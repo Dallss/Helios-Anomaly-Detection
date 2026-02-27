@@ -26,9 +26,6 @@ Data analytics and model-building repository for the Helios solar panel project:
     - Energy output analysis (`Target_Value`).
     - Panel segmentation (KMeans clustering and visualizations).
 
-- **`Bin/bin.ipynb`**  
-  - Scratch / sandbox notebook for intermediate experiments and quick tests.
-
 ### Supporting files
 
 - **`data.csv`**  
@@ -39,20 +36,15 @@ Data analytics and model-building repository for the Helios solar panel project:
 
 ### How to run
 
-1. **Set up environment**
-   - Install Python 3.9+.
-   - Create and activate a virtual environment (optional but recommended).
-   - Install dependencies (for example):
-     - `pip install pandas numpy scikit-learn matplotlib seaborn`
-2. **Get the data**
-   - Ensure `data.csv` is present in the repository root (same folder as `Main.ipynb`).
-3. **Open notebooks**
-   - Start Jupyter (e.g. `jupyter lab` or `jupyter notebook`) or open the repo in an IDE that supports notebooks (e.g. Cursor, VS Code).
-   - Navigate to the project root and open:
-     - `Main.ipynb` for the main workflow and exploratory analysis, or
-     - `Bin/Claude.ipynb` for the scripted end-to-end analysis.
-4. **Run analyses**
-   - Execute all cells in `Main.ipynb` to reproduce the data audit, cleaning explorations, and key plots.
-   - Execute all cells in `Bin/Claude.ipynb` to run the full pipeline (audit → cleaning → modeling → clustering) in one place.
-   - Open `ModelBuilderPipeline.ipynb` to inspect and re-run just the modeling pipeline for `Target_Category`.
+1. **Set up a Python environment**
+   - Create and activate a virtual environment (optional but recommended), e.g. with `venv` or `conda`.
+   - Install required packages (roughly): `pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`, and `jupyter` / `notebook` / `jupyterlab`.
+2. **Launch Jupyter**
+   - From the repository root, run `jupyter lab` or `jupyter notebook`, then open the notebooks listed above.
+3. **Load and explore the data**
+   - Open `Main.ipynb` and run the cells from top to bottom to load `data.csv`, inspect data quality, and reproduce exploratory plots.
+4. **Reproduce modeling pipelines**
+   - Open `Imputation.ipynb` to rerun the masking experiment and confirm the imputation choice.
+   - Open `ModelBuilderPipeline.ipynb` to run the full classification pipeline for `Target_Category` (training, evaluation, feature importance).
+   - Open `Bin/Claude.ipynb` for the scripted, end-to-end analysis including clustering and additional visualizations.
 
