@@ -19,12 +19,6 @@ Data analytics and model-building repository for the Helios solar panel project:
     - Cleaning, outlier handling, imputation, scaling, model training, and evaluation.
     - Reports classification metrics and feature importances.
 
-- **`Bin/Claude.ipynb`**  
-  - A comprehensive, scripted **all-in-one analysis** notebook:
-    - Full data quality audit.
-    - Cleaning and preprocessing steps.
-    - Energy output analysis (`Target_Value`).
-    - Panel segmentation (KMeans clustering and visualizations).
 
 ### Supporting files
 
@@ -46,5 +40,5 @@ Data analytics and model-building repository for the Helios solar panel project:
 4. **Reproduce modeling pipelines**
    - Open `Imputation.ipynb` to rerun the masking experiment and confirm the imputation choice.
    - Open `ModelBuilderPipeline.ipynb` to run the full classification pipeline for `Target_Category` (training, evaluation, feature importance).
-   - Open `Bin/Claude.ipynb` for the scripted, end-to-end analysis including clustering and additional visualizations.
+
 

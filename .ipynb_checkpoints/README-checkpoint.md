@@ -1,21 +1,12 @@
 ## Helios Anomaly Detection – Repository Guide
 
-This repository contains all the work and final deliverables for the **Helios Anomaly Detection** project (CMSC 173 Midterm).
+Data analytics and model-building repository for the Helios solar panel project: exploratory analysis, data quality audit, cleaning pipeline, and machine learning models for status prediction and energy-output analysis.
 
 ### Where to start
 
-- **`report.md`**  
-  - This is the **final written report** for the project, structured exactly around the exam brief:
-    - Data Quality Audit
-    - Data Cleaning & Preprocessing Strategy
-    - Operational Status Prediction (`Target_Category`)
-    - Energy Output Analysis (`Target_Value`)
-    - Panel Segmentation (clustering)  
-  - Intended for non-technical readers (lead researchers).
-
 - **`Main.ipynb`**  
   - The **main working notebook / work table**.  
-  - Contains exploratory data analysis, visualizations, data quality checks, and intermediate experiments used to develop the final approach.
+  - Contains exploratory data analysis, visualizations, data quality checks, and intermediate experiments used to develop the final approach and conclusions.
 
 ### Core analysis notebooks
 
@@ -28,6 +19,7 @@ This repository contains all the work and final deliverables for the **Helios An
     - Cleaning, outlier handling, imputation, scaling, model training, and evaluation.
     - Reports classification metrics and feature importances.
 
+
 ### Supporting files
 
 - **`data.csv`**  
@@ -36,13 +28,17 @@ This repository contains all the work and final deliverables for the **Helios An
 - **`notes.md`**  
   - Short personal notes and design thoughts (e.g., on missing vs corrupted values and their modeling implications).
 
-- **`.ipynb_checkpoints/` and `Bin/.ipynb_checkpoints/`**  
-  - Auto-generated Jupyter checkpoint files (safe to ignore).
-
 ### How to run
 
-1. Ensure you have Python and the required libraries installed (e.g. `pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`).
-2. Open the repository in your IDE or Jupyter environment.
-3. Run `Main.ipynb` or `Bin/Claude.ipynb` to reproduce the analysis; use `ModelBuilderPipeline.ipynb` for a focused look at the modeling pipeline.
-4. Read `report.md` for the narrative summary tailored to the project brief.
+1. **Set up a Python environment**
+   - Create and activate a virtual environment (optional but recommended), e.g. with `venv` or `conda`.
+   - Install required packages (roughly): `pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`, and `jupyter` / `notebook` / `jupyterlab`.
+2. **Launch Jupyter**
+   - From the repository root, run `jupyter lab` or `jupyter notebook`, then open the notebooks listed above.
+3. **Load and explore the data**
+   - Open `Main.ipynb` and run the cells from top to bottom to load `data.csv`, inspect data quality, and reproduce exploratory plots.
+4. **Reproduce modeling pipelines**
+   - Open `Imputation.ipynb` to rerun the masking experiment and confirm the imputation choice.
+   - Open `ModelBuilderPipeline.ipynb` to run the full classification pipeline for `Target_Category` (training, evaluation, feature importance).
+
 
